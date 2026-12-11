@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:gravity="center_horizontal" android:padding="16dp">
+  <FrameLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="32dp">
+    <ImageView android:layout_width="100dp" android:layout_height="100dp" android:src="@mipmap/ic_launcher" android:contentDescription="Ícono de mensajes" />
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="bottom|end" android:background="#E53935" android:padding="6dp" android:text="3" android:textColor="#FFFFFF" android:textStyle="bold" />
+  </FrameLayout>
+  <FrameLayout android:layout_width="match_parent" android:layout_height="140dp">
+    <ImageView android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/ic_launcher_background" android:scaleType="centerCrop" android:importantForAccessibility="no" />
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center" android:background="#B3000000" android:text="Taller de Android" android:textColor="#FFFFFF" android:textSize="22sp" android:padding="12dp" />
+  </FrameLayout>
+</LinearLayout>
