@@ -14,7 +14,7 @@ El proyecto parte de la aplicación realizada en clase. El menú está construid
 
 La foto, el nombre y la carrera se apilan en una columna. Una fila contiene los botones **Seguir**, **Mensaje** y **Compartir**. En el emulador se probó temporalmente la fila inicial con solo **Seguir** y **Mensaje**, ambos con peso `1`. Midieron 466 y 467 px de ancho, con un píxel de diferencia por el reparto del espacio. En la versión final, los pesos `1–2–1` hacen que **Mensaje** reciba el doble de espacio que cada uno de los otros botones. La biografía se limita a tres líneas con `android:maxLines="3"`.
 
-<img src="docs/capturas/01-perfil.png" alt="Tarjeta de perfil con tres botones y biografía" width="270">
+<img src="docs/capturas/01-perfil-victor-mendoza.png" alt="Tarjeta de perfil de Victor Mendoza con tres botones y biografía" width="270">
 
 ### 2. RelativeLayout · Tarjeta de noticia
 
