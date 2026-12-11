@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:gravity="center_horizontal" android:padding="24dp">
   <ImageView android:layout_width="120dp" android:layout_height="120dp" android:src="@mipmap/ic_launcher_round" android:contentDescription="Foto de perfil" />
-  <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:text="Alex Rivera" android:textSize="22sp" android:textStyle="bold" />
+  <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16dp" android:text="Victor Mendoza" android:textSize="22sp" android:textStyle="bold" />
   <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Estudiante de Computación" android:textSize="14sp" />
   <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="24dp" android:orientation="horizontal">
     <Button android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Seguir" android:minWidth="0dp" android:paddingStart="4dp" android:paddingEnd="4dp" android:textAllCaps="false" android:textSize="13sp" />
