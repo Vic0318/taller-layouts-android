@@ -12,7 +12,7 @@ El proyecto parte de la aplicación realizada en clase. El menú está construid
 
 ### 1. LinearLayout · Tarjeta de perfil
 
-La foto, el nombre y la carrera se apilan en una columna. Una fila contiene los botones **Seguir**, **Mensaje** y **Compartir**. En el ejemplo inicial, los dos primeros botones tenían el mismo peso y recibían el mismo ancho disponible. En la versión final, los pesos `1–2–1` hacen que **Mensaje** reciba el doble de espacio que cada uno de los otros botones. La biografía se limita a tres líneas con `android:maxLines="3"`.
+La foto, el nombre y la carrera se apilan en una columna. Una fila contiene los botones **Seguir**, **Mensaje** y **Compartir**. En el emulador se probó temporalmente la fila inicial con solo **Seguir** y **Mensaje**, ambos con peso `1`. Midieron 466 y 467 px de ancho, con un píxel de diferencia por el reparto del espacio. En la versión final, los pesos `1–2–1` hacen que **Mensaje** reciba el doble de espacio que cada uno de los otros botones. La biografía se limita a tres líneas con `android:maxLines="3"`.
 
 <img src="docs/capturas/01-perfil.png" alt="Tarjeta de perfil con tres botones y biografía" width="270">
 
@@ -24,15 +24,15 @@ La imagen queda a la izquierda. El título, la fecha y el autor se organizan a s
 
 ### 3. ConstraintLayout · Inicio de sesión
 
-Se agregó la casilla **Recordarme** entre la contraseña y los botones. Una guía vertical al 50 % divide el espacio entre **Ingresar** y **Cancelar**. Se comprobó que **Cancelar** regresa al menú. El formulario está dentro de un contenedor desplazable. Al girar el emulador, la interfaz quedó de lado, por lo que quedó pendiente comprobar el diseño en horizontal con la rotación automática activa.
+Se agregó la casilla **Recordarme** entre la contraseña y los botones. Una guía vertical al 50 % divide el espacio entre **Ingresar** y **Cancelar**. Se comprobó que **Cancelar** regresa al menú. El formulario está dentro de un contenedor desplazable. Con la rotación automática activa, el formulario se adaptó al modo horizontal. Los dos campos, **Recordarme**, los botones y el texto de registro quedaron visibles juntos. **Ingresar** y **Cancelar** permanecieron en la misma fila.
 
-Si se elimina una de las restricciones horizontales de un botón cuyo ancho es `0dp`, el ancho deja de quedar definido por ambos límites y puede cambiar su tamaño o posición.
+Al quitar temporalmente la restricción horizontal del extremo final del texto de registro (`layout_constraintEnd_toEndOf`), el texto pasó del centro al margen izquierdo y conservó su altura. La restricción inicial siguió activa. Al restaurar la otra restricción, el texto volvió a quedar centrado.
 
 <img src="docs/capturas/03-inicio-sesion.png" alt="Formulario de inicio de sesión con Recordarme y dos botones alineados" width="270">
 
 ### 4. FrameLayout · Notificaciones y banner
 
-El contador se superpone al ícono en la esquina inferior derecha con `layout_gravity="bottom|end"`. A igual elevación, una vista declarada más tarde se dibuja encima de las anteriores. Si se invierte el orden de la imagen y el contador, la imagen puede cubrir la parte de la insignia con la que se superpone. El banner usa el mismo principio para centrar texto sobre una imagen.
+El contador se superpone al ícono en la esquina inferior derecha con `layout_gravity="bottom|end"`. A igual elevación, una vista declarada más tarde se dibuja encima de las anteriores. Al invertir el orden en el XML, el ícono quedó al frente y cubrió parcialmente la insignia. Al restaurar el orden original, el contador volvió a verse completo. El banner usa el mismo principio para centrar texto sobre una imagen.
 
 <img src="docs/capturas/04-notificaciones.png" alt="Ícono con contador en la esquina inferior derecha y banner con texto centrado" width="270">
 
